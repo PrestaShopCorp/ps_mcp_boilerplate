@@ -41,7 +41,7 @@ class Ps_mcp_boilerplate extends Module
         $this->displayName = $this->l('PrestaShop MCP Boilerplate');
         $this->description = $this->l('This is simple boilerplate for ps_mcp module and demonstrate how to add some functions on another modules for ps_mcp.');
         $this->confirmUninstall = $this->l('Do you really want to uninstall this module?');
-        $this->ps_versions_compliancy = ['min' => '8.2', 'max' => _PS_VERSION_];
+        $this->ps_versions_compliancy = ['min' => '8.0', 'max' => _PS_VERSION_];
     }
 
     public function isMcpCompliant(): bool
