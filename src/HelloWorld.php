@@ -20,7 +20,7 @@ use PrestaShop\Module\PsMcpServer\Server\Attributes\PsMcpPrompt;
 use PrestaShop\Module\PsMcpServer\Server\Attributes\PsMcpPromptArgument;
 use PrestaShop\Module\PsMcpServer\Server\Attributes\PsMcpResource;
 use PrestaShop\Module\PsMcpServer\Server\Attributes\PsMcpResourceTemplate;
-use PrestaShop\Module\PsMcpServer\Server\Exceptions\PromptGetException;
+use PrestaShop\Module\PsMcpServer\Server\Exceptions\PsMcpPromptGetException;
 use PrestaShop\Module\PsMcpServer\Server\Exceptions\PsMcpResourceReadException;
 use PrestaShop\Module\PsMcpServer\Server\Exceptions\PsMcpToolCallException;
 use Product;
@@ -83,7 +83,7 @@ class HelloWorld
                 ['role' => 'assistant', 'content' => "Here is your generated image: https://your-awesome-image-generation-url?color=" . urlencode($color) . "&size=" . urlencode($size)]
             ];
         } catch (\Exception $e) {
-            throw new PromptGetException($e->getMessage(), $e->getCode());
+            throw new PsMcpPromptGetException($e->getMessage(), $e->getCode());
         }
     }
 
